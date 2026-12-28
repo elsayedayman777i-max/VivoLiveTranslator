@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vivo Live Translator</string>
+    <string name="subtitle_app">مترجم الأفلام الفوري للعربية</string>
+    <string name="pick_video">اختر فيلم من الجهاز</string>
+    <string name="open_settings">إعدادات الذكاء الاصطناعي</string>
+    <string name="missing_key_hint">اضبط مفتاح الـ API أولاً من الإعدادات لتفعيل الترجمة الفورية</string>
+    <string name="ready_hint">المحرك جاهز للترجمة الفورية من أي لغة إلى العربية</string>
+    <string name="settings_title">إعدادات الترجمة والمحرك</string>
+    <string name="save_settings">حفظ الإعدادات</string>
+    <string name="export_srt">حفظ الترجمة SRT</string>
+    <string name="live_on">الترجمة الفورية: مفعّلة</string>
+    <string name="live_off">الترجمة الفورية: متوقفة</string>
+</resources>
